@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   app:
-    image: ghcr.io/mahn-ke/backup-trigger:latest@sha256:9d7b0cf836906b80145beafa821cc0bb3bf6870efb5be8f99df260eb5306792a
+    image: ghcr.io/mahn-ke/backup-trigger:latest@sha256:783d0bb4f1743cd99ec5225e5c7950a1e82fcb1266d0a0e1ac7fa2b979e36ef4
     restart: unless-stopped
     environment:
       TF_VAR_GITHUB_PAT: ${TF_VAR_GITHUB_PAT}
